@@ -21,8 +21,13 @@ void vigenereDecrypt(char *ciphertext, char *key) {
 }
 
 int main() {
+<<<<<<< Gilchrist
+    char ciphertext[] = "Asiy Nmezpam, Ytce Wozx!"; //Pesan Enkripsi
+    char key[] = "RealKey";
+=======
     char message[] = "rey txs qb xztwxgnvotB rciS"; //Pesan Enkripsi
     char *key = "tempkey";    
+>>>>>>> main
 
     printf("Encypted Text : %s\n", ciphertext);
     vigenereDecrypt(ciphertext, key);
